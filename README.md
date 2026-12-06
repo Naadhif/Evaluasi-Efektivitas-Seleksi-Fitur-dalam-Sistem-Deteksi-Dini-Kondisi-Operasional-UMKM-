@@ -1,0 +1,2 @@
+# Evaluasi-Efektivitas-Seleksi-Fitur-dalam-Sistem-Deteksi-Dini-Kondisi-Operasional-UMKM-
+Micro, Small, and Medium Enterprises (MSMEs) are vital to the Indonesian economy, yet their operations are vulnerable to financial problems. This study evaluates Random Forest and Decision Tree-based feature selection for early detection of MSME operational conditions on a synthetic dataset of 150,000 samples, 9 features, and four classes
