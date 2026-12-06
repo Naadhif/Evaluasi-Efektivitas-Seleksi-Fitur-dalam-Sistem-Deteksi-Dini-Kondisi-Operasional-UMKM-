@@ -64,7 +64,6 @@ eksperimen-daming/
 │
 ├── Eksperimen_Daming.ipynb      # Notebook utama berisi seluruh pipeline
 ├── synthetic_umkm_data.csv      # Dataset input (sintetis, wajib ada/di-upload)
-├── hasil_evaluasi_umkm.xlsx     # Output hasil evaluasi (dibuat otomatis setelah run)
 ├── requirements.txt             # Daftar dependensi Python
 └── README.md                    # Dokumentasi ini
 ```
